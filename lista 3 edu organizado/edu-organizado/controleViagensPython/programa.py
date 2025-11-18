@@ -1,5 +1,4 @@
 from funcoes import*
-
 listaViagens= [{
     'motorista' : 'larissa','destino':'eeep','distancia':'2km','consumo':'15','valor':'30',}, 
     ]
@@ -15,3 +14,14 @@ while True:
     escolha = int(input("digite um numero: "))
     if escolha == 1:
         registrar_viagem(listaViagens)
+    if escolha == 2:
+        exibir_viagens(listaViagens)      
+    if escolha == 3:
+        buscar_motorista(listaViagens)  
+    if escolha == 4:
+        viagem_mais_cara(listaViagens)
+    if escolha == 5:
+        media_consumo(listaViagens)
+    if escolha == 0:
+        print('seu codico acabou')
+        break

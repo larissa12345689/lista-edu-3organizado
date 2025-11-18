@@ -22,26 +22,21 @@ def registrar_viagem(listaViagens):
     listaViagens.append(dict)
     print("viagem resistrada com sucesso")
     
-    
-    
-
 def exibir_viagens(listaViagens):
     print(listaViagens)
 
-
-def buscar_motorista(listaViagens, motorista):
+def buscar_motorista(listaViagens):
     motorista = input("digite qual motorista vc deseja verificar: ")
     resultados = []
     for i in listaViagens:
         if i["motorista"] == motorista:
             resultados.append(i)
-            print(resultados)
     return resultados
 
 def viagem_mais_cara(listaViagens):
     maiorGasto = 0
     for i in listaViagens:
-        if i['valor'] >= maiorGasto:
+        if i["valor"] >= maiorGasto:
             maiorGasto = i['valor']
             print(maiorGasto)
     return maiorGasto        
